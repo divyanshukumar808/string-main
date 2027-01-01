@@ -61,6 +61,6 @@ Live website:
 https://strings-ehsan.netlify.app/
 
 Developer:
-Ahsaan Shafi
+Divyanshu kumar
 
-https://github.com/Ahsaanshafi
+https://github.com/divyanshukumar808
