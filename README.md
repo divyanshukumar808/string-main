@@ -8,7 +8,7 @@
 
 **Transform hand movements into music.**
 
-[LAUNCH STRINGS](https://strings-ehsan.netlify.app/) · [VIEW SOURCE](https://github.com/Ahsaanshafi/strings)
+[LAUNCH STRINGS](https://string-divyanshu.netlify.app/) · [VIEW SOURCE](https://github.com/divyanshukumar808)
 
 ![Status](https://img.shields.io/badge/STATUS-LIVE-22c55e?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/PLATFORM-WEB-2563eb?style=for-the-badge)
@@ -52,13 +52,13 @@ Using real-time hand tracking and browser-based audio, users can play virtual st
 ### Installation
 
 ```bash
-git clone https://github.com/Ahsaanshafi/strings.git
+git clone https://github.com/divyanshukumar808
 cd strings
 npm install
 py -m http.server 8000 --bind 127.0.0.1
 ```
 Live website:
-https://strings-ehsan.netlify.app/
+https://string-divyanshu.netlify.app/
 
 Developer:
 Divyanshu kumar
